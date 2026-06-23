@@ -1,0 +1,10 @@
+project_id = "qtwnvdkydjlgodipvaom"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.analyze]
+verify_jwt = false
+
+[functions.jobs]
+verify_jwt = false
